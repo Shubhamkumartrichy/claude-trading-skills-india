@@ -50,6 +50,9 @@ RELIANCE का पूरा analysis करो। मेरे पास ₹1,6
 Broker नहीं जोड़ना? `pip install yfinance` कर लें, skills खुद NSE data ले आएँगी। बाकी किसी चीज़ के
 लिए कोई Python package नहीं चाहिए।
 
+**Codex और Antigravity** में इसी skill pack को अपने प्रोजेक्ट के `.agents/skills/` फ़ोल्डर में
+इंस्टॉल करें। [इंस्टॉल करने के चरण और सैंपल CSV](README.md#codex-and-antigravity) देखें।
+
 ## 💬 आप क्या पूछ सकते हैं
 
 | आप पूछें | Claude करेगा |

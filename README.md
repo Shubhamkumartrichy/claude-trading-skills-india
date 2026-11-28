@@ -37,8 +37,8 @@ maths instead of guessing. Some of what it knows that most tools get wrong:
   <img src="docs/assets/demo.svg" alt="Animated demo: broker charges comparison, holiday-adjusted NIFTY expiries and an Indian tax estimate, from the bundled calculators" width="100%">
 </p>
 
-> Works in **Claude Code** as a plugin. The skills use the standard `SKILL.md` format, so any agent
-> that supports Agent Skills can load them.
+> Install as a plugin in **Claude Code**, or as [project skills](#codex-and-antigravity) in
+> **Codex** and **Antigravity**. All three use the same `SKILL.md` files.
 
 <a id="quick-start"></a>
 
@@ -66,6 +66,29 @@ Analyze HDFCBANK. I hold 300 shares at ₹1,620 since March 2026.
 
 No broker? Run `pip install yfinance` and the skills fetch NSE data themselves. No Python packages
 are needed for anything else.
+
+### Codex and Antigravity
+
+Clone this repository, then run the installer from the checkout with Python 3.10 or later.
+
+```shell
+git clone https://github.com/Shubhamkumartrichy/claude-trading-skills-india.git
+cd claude-trading-skills-india
+python tools/install_skills.py .
+```
+
+Use `python3` if that is your Python command. Replace `.` with the path to an existing project to
+install there. The installer copies the full pack into that project's `.agents/skills/` so scripts
+in sibling skills remain available. It stops if any destination already exists for a skill in the
+pack. To update, move aside the previously installed pack
+folders and rerun the installer from the updated checkout.
+
+Open the target project in Codex or Antigravity and start a new conversation. Try
+“Use the technical-analysis skill to summarize `examples/sample_ohlcv.csv`.” For another project,
+point the agent to the CSV in the checkout. This example runs offline with the bundled synthetic data.
+
+[Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) ·
+[Antigravity skill discovery](https://antigravity.google/docs/skills)
 
 <details>
 <summary><b>Other ways to install</b></summary>

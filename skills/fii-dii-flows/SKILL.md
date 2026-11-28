@@ -39,8 +39,8 @@ proves the order (a day above 12); otherwise the script stops and asks for `--da
 
 ## Getting the files
 
-nseindia.com blocks scripted requests: download in a browser, or use WebSearch/WebFetch on sites that
-republish the figures (cite them). Never invent a missing day.
+nseindia.com blocks scripted requests. Download the files in a browser, or find the figures on
+sites that republish them and cite those sources. Never invent a missing day.
 
 | Command | Source | Format handled |
 |---|---|---|

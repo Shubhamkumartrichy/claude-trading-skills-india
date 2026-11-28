@@ -10,11 +10,12 @@ Thanks for helping Indian traders get correct answers. The most valuable contrib
 ## Repository layout
 
 ```
-skills/<skill-name>/SKILL.md        instructions Claude loads (frontmatter: name, description)
+skills/<skill-name>/SKILL.md        shared skill instructions (frontmatter: name, description)
 skills/<skill-name>/scripts/*.py    standard-library calculators that skill (and siblings) run
 skills/<skill-name>/references/     long reference material loaded on demand
 tests/                              unittest suite + fixtures (run before every PR)
 tools/check_freshness.py            monthly staleness check used by CI
+tools/install_skills.py             project installer for Codex and Antigravity
 examples/                           synthetic sample data for trying the scripts
 docs/assets/                        README images
 ```
@@ -44,10 +45,10 @@ the sources that count.
 ## Writing or changing a skill
 
 - `name` in the frontmatter must equal the folder name. `description` must be 100–1024 characters
-  and say **what** the skill does and **when** to use it, with example phrasings. Claude decides
-  when to load a skill from that description.
-- Write instructions for Claude: imperative, concrete, India-specific. Show commands that run, and
-  output templates.
+  and say **what** the skill does and **when** to use it, with example phrasings. Agents use that
+  description to decide when to load a skill.
+- Write imperative, concrete, India-specific instructions. Describe shared tools by capability and
+  label any client-specific setup. Show commands that run and output templates.
 - Reference scripts relative to the skill folder (`scripts/x.py`, or `../other-skill/scripts/x.py`).
   `tests/test_skills.py` checks that every referenced path exists.
 - Use ₹ with Indian digit grouping (₹1,25,000), lakh/crore, IST, and NSE symbols.

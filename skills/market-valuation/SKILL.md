@@ -40,8 +40,8 @@ the column, or `--date-format`.
 
 ## Where each number comes from
 
-Fetch current values with WebSearch/WebFetch, cite each source and date, and never invent a missing
-one. nseindia.com and niftyindices.com block scripts, so the user downloads those CSVs in a browser.
+Look up current values online, cite each source and date, and never invent a missing one.
+nseindia.com and niftyindices.com block scripts, so the user downloads those CSVs in a browser.
 
 | Input | Source | Notes |
 |---|---|---|

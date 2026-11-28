@@ -43,7 +43,7 @@ niftyindices list) adds sector participation. Also: `--as-of DATE` (replay), `--
   `--universe-file` or `--members`.
 - **Exchange-wide A/D (`--ad-csv`):** NSE and BSE show daily advances, declines and unchanged counts,
   and 52-week high/low lists, on their market-data pages. nseindia.com blocks scripts, so copy the
-  numbers by hand or find them with WebSearch in market-wrap reports, citing the source. Columns:
+  numbers by hand or search market-wrap reports, citing the source. Columns:
   `Date,Advances,Declines[,Unchanged,New 52W Highs,New 52W Lows,NIFTY 50]`. Any case or spacing
   works, and the index column feeds the divergence check. This mode gives A/D, McClellan, thrust and
   highs/lows but no DMA participation (that needs per-stock prices).

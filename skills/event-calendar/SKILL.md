@@ -56,7 +56,7 @@ RBI, FOMC and US CPI have no dependable rule, so they appear only from the file.
    FOMC, BLS, MSCI, GDP) ends within `--days`, when upcoming rows were verified more than
    `--max-age` days ago, when a row is unverified, and when the holiday list in `options.py` is
    about to run out. `--strict` exits 1, so freshness tooling can call it with `--json`.
-2. For each warning, WebSearch the primary source: rbi.org.in (MPC schedule press release),
+2. For each warning, search for the primary source online: rbi.org.in (MPC schedule press release),
    federalreserve.gov (FOMC calendar), bls.gov/schedule, msci.com (index review dates), the
    mospi.gov.in Advance Release Calendar, and the Parliament Budget Session notice.
 3. Edit the CSV row (`date,category,title,impact,source,verified_on`), with the URL and today's date.
@@ -71,7 +71,7 @@ Two CSV shapes, which can be mixed across files:
   board meeting, ex-date/dividend/bonus/split, AGM or lock-in.
 - `date,category,title[,impact][,symbol]` for anything else.
 
-Collect dates with WebSearch (exchange board-meeting and corporate-action pages, IPO lock-in
+Collect dates from official web sources (exchange board-meeting and corporate-action pages, IPO lock-in
 schedules) or a broker MCP, and save them to a file. Duplicates (same symbol, date and category)
 are merged, and a row with a known timing replaces one without. Results or board meetings with
 unknown timing count both the meeting day and the next session.

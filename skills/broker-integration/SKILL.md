@@ -1,7 +1,7 @@
 ---
 name: broker-integration
 description: |
-  Connect Claude to Indian brokers and use them safely: official MCP servers for Groww, Zerodha
+  Connect to Indian brokers and use them safely: official MCP servers for Groww, Zerodha
   Kite, Dhan, Upstox, Fyers and Kotak Neo (endpoints, auth, read vs order capabilities as of Oct 2026),
   tool discovery and capability mapping, saving candles for the analysis scripts, a mandatory
   order-confirmation protocol, SEBI retail-algo/static-IP rules, and data fallbacks (yfinance, CSV).
@@ -27,7 +27,12 @@ description: |
 
 Capabilities change often. After connecting, list the actual tools and trust that list over this table.
 
-## Connect (Claude Code)
+## Connect
+
+Use the MCP tools available in the current client. When no broker MCP is configured, use the data
+fallbacks below.
+
+### Claude Code
 
 ```bash
 claude mcp add --transport http groww https://mcp.groww.in/mcp
