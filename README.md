@@ -256,6 +256,15 @@ claude mcp add --transport http kite https://mcp.kite.trade/mcp
 Checked October 2026. Brokers change capabilities often, so Claude lists the connected tools before
 using them.
 
+**Filings and fundamentals (no broker needed).** For research rather than orders, [eqdoc](https://eqdoc.com/mcp) is a
+read-only MCP built on NSE and BSE exchange filings: results, shareholding, insider trades and deals, management commentary
+and promise track record, valuation history and technicals. It pairs with any broker above: research with eqdoc, trade with
+your broker.
+
+```bash
+claude mcp add --transport http eqdoc https://mcp.eqdoc.com/mcp
+```
+
 <a id="safety"></a>
 
 ## 🛡️ Safe by design
